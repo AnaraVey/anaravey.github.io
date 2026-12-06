@@ -99,3 +99,24 @@ nav a:focus-visible {
         gap: 4px 16px;
     }
 }
+.introduction {
+    background-color: #E8E2D7;
+    color: #192B36;
+    padding: 48px 24px;
+}
+
+.introduction h2 {
+    font-size: 1.75rem;
+    font-weight: normal;
+    line-height: 1.4;
+    max-width: 60ch;
+    margin: 0 auto 32px;
+}
+
+.introduction p {
+    font-size: 1.125rem;
+    line-height: 1.9;
+    max-width: 65ch;
+    margin: 0 auto 24px;
+    text-align: left;
+}
