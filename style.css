@@ -1,20 +1,101 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #102538;
-    color: #F4EBDD;
+    margin: 0;
+    background-color: #192B36;
+    color: #E8E2D7;
     font-family: Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+header {
+    padding: 24px 16px 16px;
     text-align: center;
+    border-bottom: 1px solid #B7A17C;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin: 0 0 12px;
 }
 
 nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 18px;
-    padding: 15px;
+    gap: 8px 24px;
+    padding: 10px;
 }
 
 nav a {
-    color: #D6BD91;
+    color: #B7A17C;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 1rem;
+    padding: 8px 4px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: #E8E2D7;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #E8E2D7;
+    outline-offset: 4px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    padding: clamp(24px, 5vw, 80px);
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: normal;
+    line-height: 1.25;
+    margin: 0 0 24px;
+}
+
+.hero-text p {
+    font-size: 1.125rem;
+    line-height: 1.9;
+    max-width: 38ch;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text {
+        padding: 36px 24px 48px;
+    }
+
+    nav {
+        gap: 4px 16px;
+    }
 }
