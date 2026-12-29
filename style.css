@@ -160,14 +160,14 @@ nav a:focus-visible {
     background-color: #E8E2D7;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    padding: 48px 6%;
+    padding: 64px 6%;
     text-align: center;
 }
 
 .section-entrances a {
     color: #192B36;
     text-decoration: none;
-    padding: 20px 32px;
+    padding: 20px 16px;
 }
 
 .section-entrances a + a {
@@ -175,13 +175,13 @@ nav a:focus-visible {
 }
 
 .section-entrances h2 {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: normal;
     margin: 0 0 12px;
 }
 
 .section-entrances p {
-    font-size: 1rem;
+    font-size: 1.125rem;
     line-height: 1.6;
     margin: 0;
 }
