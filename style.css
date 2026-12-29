@@ -156,4 +156,39 @@ nav a:focus-visible {
         object-position: 40% center;
     }
 }
+.section-entrances {
+    background-color: #E8E2D7;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 48px 6%;
+    text-align: center;
+}
+
+.section-entrances a {
+    color: #192B36;
+    text-decoration: none;
+    padding: 20px 32px;
+}
+
+.section-entrances a + a {
+    border-left: 1px solid #B7A17C;
+}
+
+.section-entrances h2 {
+    font-size: 1.75rem;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+.section-entrances p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.section-entrances a:hover h2 {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
 
