@@ -201,5 +201,23 @@ nav a:focus-visible {
     height: auto;
     margin: 0 auto 16px;
 }
+.section-entrances .publication-heading {
+    grid-column: 1 / -1;
+    display: flex;
+align-items: center;
+gap: 24px;
+    color: #192B36;
+    font-size: 1.75rem;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0 0 24px;
+}
+.section-entrances .publication-heading::before,
+.section-entrances .publication-heading::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #B7A17C;
+}
 
 
