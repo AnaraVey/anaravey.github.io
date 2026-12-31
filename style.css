@@ -252,5 +252,12 @@ gap: 24px;
     background-color: #B7A17C;
     margin: 0 auto 28px;
 }
+.site-footer {
+    background-color: #192B36;
+    color: #E8E2D7;
+    border-top: 1px solid #B7A17C;
+    padding: 40px 6%;
+    text-align: center;
+}
 
 
