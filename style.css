@@ -283,4 +283,51 @@ gap: 24px;
     letter-spacing: 1px;
 }
 
+.publication-intro {
+    background-color: #192B36;
+    color: #E8E2D7;
+    padding: 80px 10%;
+    text-align: center;
+}
 
+.publication-intro h2 {
+    font-size: 3rem;
+    font-weight: normal;
+    font-style: italic;
+    color: #B7A17C;
+    margin: 0 0 16px;
+}
+.publication-intro p {
+    font-size: 1.25rem;
+    font-style: italic;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.writing-collection {
+    background-color: #E8E2D7;
+    color: #192B36;
+    padding: 64px 10%;
+    min-height: 320px;
+}
+.writing-collection h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    font-style: italic;
+    text-align: center;
+    margin: 0 0 32px;
+}
+.writing-collection h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 1px;
+    background-color: #B7A17C;
+    margin: 20px auto 0;
+}
+.collection-empty {
+    font-size: 1.125rem;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+}
