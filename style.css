@@ -259,5 +259,28 @@ gap: 24px;
     padding: 40px 6%;
     text-align: center;
 }
+.site-footer .footer-name {
+    font-size: 1.75rem;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin: 0 0 8px;
+}
+.site-footer .footer-title {
+    font-size: 1.125rem;
+    font-style: italic;
+    color: #B7A17C;
+    margin: 0 0 24px;
+}
+.site-footer nav {
+    justify-content: center;
+    gap: 8px 24px;
+    margin: 0 0 24px;
+}
+.site-footer .footer-copyright {
+    font-size: 0.875rem;
+    color: #B7A17C;
+    margin: 0;
+    letter-spacing: 1px;
+}
 
 
