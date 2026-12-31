@@ -362,6 +362,12 @@ gap: 24px;
     color: #756247;
     letter-spacing: 1px;
     margin: 0;
+    text-decoration: none;
+}
+.reading-link:hover,
+.reading-link:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 .essay-page {
     background-color: #E8E2D7;
